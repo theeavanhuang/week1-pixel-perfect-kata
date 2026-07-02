@@ -1,0 +1,35 @@
+.container{
+    max-width: 640px;
+    margin: 50px auto;
+    display: flex;
+    .right{
+        .section{
+            display: flex;
+            img{
+                margin-bottom:24px;
+            }
+            .text{
+                width: 288px;
+                margin: 0 20px;
+                .title{
+                    font-size:20px;
+                    line-height: 1.2;
+                }
+                .subtitle{
+                    font-size: 16px;
+                    line-height: 1.5;
+                }
+            }
+        }
+    }
+}
+.footer{
+max-width: 640px;
+margin: 0 auto;
+height:120px;
+text-align: center;
+p{
+    font-size: 16px;
+    line-height: 1.5;
+}
+}
